@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Constructor</h1>
+    <pre>
+        1. builtin
+        Date, Number, Boolean,String,object,Math,Array,Map,Set ,
+        2. custom
+    </pre>
+    <script>
+        let x = new Date();
+        document.writeln(`<p> ${x} </p>`);
+
+
+        //methods of date - IST
+        document.writeln(`<h3> Day = ${ x.getDay() } </h3>`);
+        document.writeln(`<h3> Date = ${ x.getDate() } </h3>`);
+        document.writeln(`<h3> month = ${ x.getMonth() } </h3>`);
+        document.writeln(`<h3> Full year = ${ x.getFullYear() } </h3>`);
+        document.writeln(`<h3> year = ${ x.getYear() } </h3>`);
+
+        // methods of time - IST
+        document.writeln(`<h3> Hour = ${ x.getHour() } </h3>`);
+        document.writeln(`<h3> Min = ${ x.getMinutes() } </h3>`);
+        document.writeln(`<h3> Sec = ${ x.getSeconds() } </h3>`);
+        document.writeln(`<h3> Millisecond = ${ x.getMilliseconds() } </h3>`);
+
+        </script>
+</body>
+</html>

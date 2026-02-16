@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Recipes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #dbb5c0;
+      text-align: center;
+    }
+    .tabs {
+      width: 80%;
+      margin-top: 200px;
+      background: linear-gradient(120deg, rgb(10, 29, 71), #4CAF50);
+      height: 600px;
+      width: 200vh
+      
+    }
+
+    /* Hide radio buttons */
+    .tabs input {
+      display: none;
+    }
+
+    /* Tab labels */
+    .tabs label {
+      padding: 10px 20px;
+      background: #ddd;
+      cursor: pointer;
+      border-radius: 8px 8px 0 0;
+      margin-right: 5px;
+      transition: 0.3s;
+      margin-top: 200px;
+    
+    }
+
+    
+    .tabs input:checked + label {
+      background: #4CAF50;
+      color: white;
+    }
+
+    /* Content box */
+    .tab-content {
+      border: 1px solid #ccc;
+      padding: 15px;
+      background: #fff;
+      display: none;
+      text-align: left;
+      margin-top: 100px;
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      -webkit-text-stroke-width: 1px;
+            -webkit-text-stroke-color: rgb(4, 15, 10);
+            color: rgb(87, 22, 25);
+            /* text-shadow: 5px 2px 2px #0c0c0c; */
+            
+    }
+
+    /* Show content when checked */
+    #tab1:checked ~ #content1,
+    #tab2:checked ~ #content2,
+    #tab3:checked ~ #content3 {
+      display: block;
+    }
+    h1{
+        font-size: 60px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        word-spacing: 3px;
+        color: rgb(21, 21, 61);
+    }
+  </style>
+</head>
+<body>
+
+  <h1><center>🍽️Essence of Taste🍽️</center></h1>
+    <h3><center>"Discover the true Essence of flavors with simple,soulful recipes made with love"</center></h3>
+    <nav>
+        
+        
+        
+            
+            <div class="search-box">
+                <input type="text" placeholder="Search Recipes">
+            </div></nav>
+
+  <div class="tabs">
+    <!-- Tabs -->
+    <input type="radio" id="tab1" name="tab" checked>
+    <label for="tab1">Masala omlette</label>
+
+    <input type="radio" id="tab2" name="tab">
+    <label for="tab2">Vegetable puloa</label>
+
+    <input type="radio" id="tab3" name="tab">
+    <label for="tab3">Mushroom gravy</label>
+
+    <!-- Content -->
+    <div id="content1" class="tab-content">
+      <h2>Masala Omlette</h2>
+                    <p>Ingredients:</p>
+                    <ul>
+                        <li>2 Eggs, onion</li>
+                        <li>Tomato, Green Chilli</li>
+                        <li>Coriander leaves, salt, oil</li>
+                    </ul>
+                    <p>Steps: </p>
+                    <ol>
+                        <li>Crack the eggs into a bowl and whisk well</li>
+                        <li>Add chopped onion, tomato, green chilli,Coriander,salt,and pepper</li>
+                        <li>Heal oil in a pan</li>
+                        <li>Pour the mixture and spread evenly</li>
+                        <li>Cook both sides until golden brown</li>
+                        <li>Serve hot with bread or roti</li>
+                    </ol>
+                </div>
+                <div id="content2" class="tab-content" >
+                    <h2>Vegetable pulao</h2>
+                    <p>Ingredients</p>
+                    <ul>
+                        <li>1 cup rice, 1 cup mixed Vegetables</li>
+                        <li>1 onion,1 tsp ginger-garlic paste</li>
+                        <li>spices(jeera, garam masala), oil</li>
+                    </ul>
+                    <p>Steps</p>
+                    <ol>
+                        <li>Wash and soak rice for 15 min</li>
+                        <li>Heat oil in a pan, add jeera and onion</li>
+                        <li>Add ginger garlic paste and saute</li>
+                        <li>Add chopped vegetables and stir</li>
+                        <li>Add soaked rice,Water(2 cups),and spices</li>
+                        <li>Cover and cook until rice is soft</li>
+                        <li>Serve with hot raita or pickle</li>
+                    </ol>
+                </div>
+                <div id="content3" class="tab-content">
+                    <h2>Mushroom Gravy</h2>
+                    <p>Ingredients</p>
+                    <ul>
+                        <li>Mushrooms,onion</li>
+                        <li>tomato,ginger-garlic paste</li>
+                        <li>Turmeric, chilli powder</li>
+                    </ul>
+                    <p>Steps</p>
+                    <ol>
+                        <li>Heat oil,saute chopped onions until golden </li>
+                        <li>Add ginger-garlic paste and chopped tomatoes, cook until soft</li>
+                        <li>mix Turmeric, chilli powder, and coriander powder</li>
+                        <li>Add sliced Mushrooms and cook 3-4 minutes</li>
+                        <li>Add water, cover and cook</li>
+                        <li>serve with hot roti</li>
+                    </ol>
+                </div>
+            </div>
+            <footer>
+                @2025Priyanka's kitchen | made with💖
+            </footer>
+    
+</body>
+</html>

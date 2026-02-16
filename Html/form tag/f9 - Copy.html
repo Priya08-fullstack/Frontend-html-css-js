@@ -1,0 +1,225 @@
+<html>
+    <head>
+        <title>HTML FORM EXAMPLE</title>
+        <style>
+            *{
+                padding:0;
+                margin:0
+            }
+            .container{
+                height: 100vh;
+                /* background-color: lightblue; */
+                background: linear-gradient(30deg, rgba(191, 226, 171, 0.582), rgb(17, 17, 66));
+                display: flex;
+                padding: 4%;
+
+            }
+            .left{
+                 background-color: rgba(39, 62, 77, 0.904);
+                color: whitesmoke;
+                width: 900px;
+                height: 50vh;
+                
+                padding: 4px;
+                margin-left: 150px;
+                border-radius: 20px;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+                
+            }
+                
+                
+            
+            .right{
+                height: 46.5vh;
+                background-color:white;
+                width: 500px;
+                padding:20px;
+                border-radius: 12px;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+            }
+                
+                
+
+            
+            form{
+                display: flex;
+                flex-direction: column;
+            }
+            input{
+                width: 100%;
+                padding: 10px;
+                margin-top: 5pxpx;
+                margin-bottom: 5px;
+                border-radius: 5px;
+                outline: none;
+                border: none;
+                border: 1px solid rgba(29, 29, 184, 0.664);
+                color: navy;
+
+            }
+            h1{
+                padding: 50px;
+                
+                font-family: Arial, Helvetica, sans-serif;
+                font-size: 50px;  
+                text-align: center; 
+                
+            }
+    
+            p{
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                font-size: 20px;
+            }   
+            ul li{
+                margin-left: 30px;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                margin-top: 5px;
+                margin-bottom: 5px;
+
+            }  
+            h2{
+                text-align: center;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-size: 50px;
+                margin-top: 50px;
+                border-bottom: 1px white;
+                color: rgb(148, 223, 223);
+                text-shadow:4px 0 0 rgb(168, 68, 68);
+                
+            }  
+            .form-title{
+                font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+                margin-top: 10px;
+                font-size: 20px;
+                color: navy
+                
+
+            } 
+            .star-underline{
+                list-style: none;
+            }
+            
+            
+            
+            .star-underline li::before{
+                content: "⭐";
+                color: gold;
+            }
+            select{
+                width:100%;
+                padding: 10px;
+                border-radius: 10px;
+                margin-top: 10px;
+                margin: auto;
+                color: rgb(13, 13, 104);
+                border: none;
+                border: 1px solid rgba(29, 29, 184, 0.664);
+                            }
+            marquee{
+                color: yellowgreen;
+                font-size: 30px;
+            }
+            button{
+                background-color: rgb(26, 32, 65);
+                color: aliceblue;
+                padding:10px;
+                border-radius: 20px;
+                cursor: pointer;
+                border: none;
+
+
+            
+            }
+            button:hover {
+
+            background-color: #255380a4;
+            }
+            .gender-option{
+                display: flex;
+                align-items: center;
+                margin: 5px;
+                font-size: 15px;
+            }
+            .gender-option input{
+                margin-right: 2px;
+                margin-left: 2px;
+            }
+            .outlined-text{
+                font-size: 40px;
+                color: white;
+                -webkit-text-stroke: 2px black ;
+
+            }
+
+
+            
+
+        </style>
+        
+            
+        
+    </head>
+    <body>
+        <marquee></marquee>
+        
+        <div class="container">
+            <div class="left">
+                <marquee>HURRY UP!....limitied seats available </marquee>
+                <hr><h1 class="outlined-text">WELCOME</h1>
+                <p>"we are delighted to announce that applications are now open!...Dont miss this opportunity-apply today"</p><br>
+            <ul class="star-underline">
+                <li>Boost your career with industry-ready skills</li>
+                <li>Learn from experts</li>
+                <li>Flexible learning option</li>
+                <li>Begginer-friendly and advanced modules</li>
+            </ul>
+                
+            
+        <h2>BE PRACTICAL</h2>
+    </div>
+
+
+            
+            <div class="right">
+            <div class="form">
+              <div class="form-title">Your journey begins today</div>  
+              <input type="text" placeholder="✍️Name" required>
+                <label>⚧️Gender</label><br>
+                <div class="gender-option">
+                    <input type="radio" id="male" name="gender" value="Male">
+                <label for="Male">🙍‍♂️Male</label>
+                <input type="radio" id="Female" name="gender" value="Female">
+                <label for="Female">🙍‍♀️Female</label>
+                <input type="radio" id="other" name="gender" value="other">
+                <label for="other">🌈Others</label>
+                </div>
+                
+
+                <input type="date" placeholder="🎂DOB" required>
+                <input type="tel" placeholder="📞Phone Number" required>
+                <input type="text" placeholder="📍address" required>
+                <input type="text" placeholder="🎓qualification" required>
+                <select required>
+                    <option value="">🌐Program applying for</option>
+                    <option>Data Science</option>
+                    <option>Python Full Stack</option>
+                    <option>Java Full Stack</option>
+                    <option>Mern Full Stack</option>
+                    <option>Machine Learning</option>
+                </select>
+                
+                <form action="Upload.php" method="post" enctype="multipart/form-data">
+                    <label for="resume" >Upload ur resume:</label>
+                    <input type="file" id="resume" name="Submit application">
+                    <button type="submit">SUBMIT</button>
+                </form>
+
+            </div>
+        </div>
+        
+
+            </div>
+
+        </div>
+    </body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>Text inserting inside the canvas graphics</h1>
+    </center>
+    <hr>
+       <canvas id="canvas2" width="400" height="400" style=" border: 2px solid #0c0c0c;"></canvas>
+
+
+
+       <script>
+        var canvas2 = document.getElementById('canvas2').getContext('2d');
+
+        canvas2.font = '40pt Times New Roman';
+        canvas2.fillStyle = "blue";
+        canvas2.fillText('Hello world', 110, 200); //text, x-axis, y-axis
+       </script>
+</body>
+</html>
+
+

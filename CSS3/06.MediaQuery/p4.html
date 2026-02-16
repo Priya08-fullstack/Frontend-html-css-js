@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+
+        }
+        body{
+            padding:0;
+            width:100%;
+            margin:auto;
+        }
+        .container{
+            width:80%;
+            margin:auto;
+            padding:20px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+        }
+        .card{
+            text-align: justify;
+            margin: 1rem;
+            box-shadow: 5px 20px 40px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+        }
+        @media screen and (max-width:768px){
+            .container{
+                flex-direction: column;
+            }
+            .card{
+                background-color: aqua;
+            }
+        }
+        @media(min-width:769px) and (max-width:1440px){
+            .container{
+                flex-direction: column;
+                flex-wrap: wrap;
+            }
+            .card{
+                background-color: burlywood;
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>Media query</h1>
+
+    <section class="container">
+        <div class="card">
+            <h4>Product -1</h4>
+        </div>
+        <div class="content">
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Rem perferendis voluptatibus itaque ratione explicabo excepturi placeat libero mollitia inventore, nemo illum quo incidunt nesciunt veniam distinctio saepe molestiae quam sapiente.</p>
+        </div>
+        
+        <div class="card">
+            <h4>Product -2</h4>
+        </div>
+        <div class="content">
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Rem perferendis voluptatibus itaque ratione explicabo excepturi placeat libero mollitia inventore, nemo illum quo incidunt nesciunt veniam distinctio saepe molestiae quam sapiente.</p>
+        </div>
+        
+        <div class="card">
+            <h4>Product -3</h4>
+        </div>
+        <div class="content">
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Rem perferendis voluptatibus itaque ratione explicabo excepturi placeat libero mollitia inventore, nemo illum quo incidunt nesciunt veniam distinctio saepe molestiae quam sapiente.</p>
+        </div>
+        
+        <div class="card">
+            <h4>Product -4</h4>
+        </div>
+        <div class="content">
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Rem perferendis voluptatibus itaque ratione explicabo excepturi placeat libero mollitia inventore, nemo illum quo incidunt nesciunt veniam distinctio saepe molestiae quam sapiente.</p>
+        </div>
+        
+        
+    </section>
+</body>
+</html>

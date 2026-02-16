@@ -1,0 +1,31 @@
+media query related to mobile responsive view of web pages depending on the screen resolution(width*height) in px
+
+
+1.Wearable devices(Smart watch) >300px
+2.Mobiles - 350px- 
+3.Tab
+4.Notebook pc
+5.Laptop
+6.Desktop
+7.4k devices(Large screen)
+
+media query scale
+mobile-s = 320px
+mobile-m = 375px
+mobile-l = 425px
+
+tab=766px
+
+laptop = 1024px
+taltop-l=1440px
+
+4k-2560px
+
+
+properties
+1.resolution
+2.Pixel depth
+3.Color depth
+4.Orientation
+ Portrait
+ landscape

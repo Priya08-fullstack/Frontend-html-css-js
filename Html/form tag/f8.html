@@ -1,0 +1,160 @@
+ <html>
+    <head>
+        <title>HTML FORM EXAMPLES</title>
+        <style>
+            *{
+                padding: 0;
+                margin: 0;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            }
+            .container{
+                height: 100vh;
+                /* background-color: lightblue; */
+                background: linear-gradient(65deg, rgb(255, 237, 254), lightblue);
+
+                display: flex;
+                padding: 4%;
+            }
+            .left{
+                   height: 100vh;
+                background-color: linear-gradient(65deg, rgb(237, 251, 255), lightblue);
+
+                flex: 1;
+                padding: 4%;
+            }
+            .right{
+                height: 60vh;
+                background-color:white;
+                width: 500px;
+                padding:20px;
+                border-radius: 12px;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            }
+
+            ul{
+                list-style-position: inside;
+                margin: 16px;
+            }
+            ul li{
+                position: relative;
+                padding-left: 20px;
+                margin-bottom:10px;
+
+            }
+            
+            
+            
+                
+            
+        
+        
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        label {
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 4px;
+        }
+        label.req::after{
+            content:"*";
+            color: red;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 14px;
+            width: 100%;
+        }
+        textarea {
+            resize: vertical;
+            min-height: 70px;
+        }
+        button {
+            padding: 12px;
+            background-color: #0073e6;
+            color: white;
+            font-size: 15px;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            width:100%;
+        }
+        button:hover {
+            background-color: #005bb5;
+        }
+        .form-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 14px;
+            
+        }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="left">
+                <h1>Contact our sales team</h1>
+                <p>Build better processes, faster, with Airtable. Backed by advanced data security, no-code capabilities, and embedded Al, Airtable can help your team speed up important tasks and drive better results.</p>
+                <ul>
+                    <li>Vimeo connected 15+ workflows and cut tool costs</li>
+                    <li>JetBlue accelerated roadmap prioritization from weeks, to minutes</li>
+                    <li>DropBox drove top-line growth, increasing website traffic by 30%</li>
+                </ul>
+                <small>Trusted by 50% of the Fortune 1000</small><br>
+                <img scr="aws.jpg" alt="AWS">
+                <p>For technical or product support, please visit our <a href="#">Help Center</a></p>
+            </div>
+            <div class="right">
+
+    <!-- Form -->
+    <div class="form">
+        <div class="form-title">Contact our sales team</div>
+            <form>
+                 
+            
+                <input type="text" placeholder="First Name" required>
+                <input type="text" placeholder="Last Name" required>
+                <input type="email" placeholder="Work Email" required>
+                <input type="tel" placeholder="Phone Number" required>
+                <input type="text" placeholder="Company Name" required>
+                <input type="text" placeholder="Job Title" required>
+                <select required>
+                    <option value="">Select Country</option>
+                    <option>India</option>
+                    <option>USA</option>
+                    <option>UK</option>
+                    <option>Canada</option>
+                </select>
+                <select required>
+                    <option value="">How can our team help?</option>
+                    <option>Talk to sales</option>
+                    <option>Pricing & plans</option>
+                    <option>Enterprise security</option>
+                </select>
+                <textarea placeholder="How are you looking to use Airtable?"></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
+
+
+            
+
+
+
+
+      
+        
+     
+
+    
+        
+    

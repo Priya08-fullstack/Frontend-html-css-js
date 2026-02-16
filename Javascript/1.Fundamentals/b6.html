@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var x = 1;
+let y = 2;
+const z = 3;
+
+{
+    let y = 5;
+    const z = 10;
+    var x = y + z;
+    {
+        let y = x + 5;
+        const z = y + x;
+        var x = z - y;
+        {
+            let y = z - x;
+            const z = y + x;
+            x = z - y;
+            console.log("P2-1.", x, y, z);
+        }
+        console.log("P2-2.", x, y, z);
+    }
+    console.log("P2-3.", x, y, z);
+}
+console.log("P2-4.", x, y, z);
+    </script>
+</body>
+</html>

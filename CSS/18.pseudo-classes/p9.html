@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p:not(.b2){
+            width: 200px;
+            height: 200px;
+            background-color: darkslateblue;
+            color: white;
+            font-size: 1.5rem;
+            font-family: sans-serif;
+            padding: 20px;
+        }
+
+        *:not(center, h1, hr){
+            border: 5px solid #000;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <h1>:not(classname/id/tag)</h1>
+    </center>
+    <hr>
+
+    <p class="b1">block1</p>
+    <p class="b2">block2</p>
+    <p class="b3">block3</p>
+    <p class="b4">block4</p>
+    <p class="b5">block5</p>
+    <h2>heading</h2>
+</body>
+</html>

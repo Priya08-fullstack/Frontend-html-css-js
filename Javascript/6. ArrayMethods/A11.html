@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        body{
+            display:grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        @media(max-width:768px){
+            body{
+            grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+         @media(max-width:528px){
+            body{
+            grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+    
+
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script>
+        var images = [];
+       
+       function getData(){
+         axios.get("https://jsonplaceholder.typicode.com/photos")
+         .then((res)=>{
+            //if request if successfull
+            // console.log(res.data);
+
+            images=res.data; //assaigning data to images array
+
+            console.log(images);
+            for(let item of images){
+    document.write(`
+        <div class="card mb-3">
+           <div class="card-header">
+                 <img src="${item.thumbnailUrl}" class="mb-3 w-100">  
+            </div>
+
+            <p class="fs-6 mb-2"><class="text-dark">${item.title}</class=></p>
+            <p class="fs-6 mb-2"><a href="#" class="text-dark">${item.url}</a></p>
+            <p class="fs-6 mb-2"><a href="#" class="text-dark">${item.thumbnailUrl}</a></p>
+            `)}
+            
+            
+            
+         })
+         .catch((error)=>{
+            //incase error
+            console.log(error);
+            
+         })
+       
+       }
+       
+       getData();
+
+
+       
+    </script>
+</body>
+</html>
+</body>
+</html>

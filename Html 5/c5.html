@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charsets="UTF-8">
+        <meta name="viewport" contents="width=device-width, initial-scale-1.0">
+        <title>Documents</title>
+    </head>
+    <body>
+        <center>
+            <canvas id="profile" width="170" height="170" style="border: 2pxsolid#ccc; margin-top: 20px; background-color: lightgrey; border-radius:10px;"></canvas>
+        </center>
+        <script>
+            var canvas1 = document.getElementById('profile').getContext('2d');
+            canvas1.beginPath();
+            canvas1.arc(85, 180, 89, 0, 6.28);
+            canvas1.fillStyle = "grey";
+
+            canvas1.fill();
+            canvas1.closePath();
+
+            canvas1.beginPath();
+            canvas1.arc(85, 70, 59, 0, 6.28);
+            canvas1.fillStyle = "grey";
+            canvas1.fill();
+
+            canvas1.strokeStyle = "lightgrey";
+            canvas1.lineWidth = 10
+            canvas1.stroke();
+            canvas.closePath();
+
+        </script>
+    </body>
+
+</html>

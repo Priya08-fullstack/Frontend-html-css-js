@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #blk{
+            width:270px;
+            height:200px;
+            background-color: teal;
+            color:#fff;
+            padding:20px;
+            float: right;
+
+        }
+    </style>
+</head>
+<body>
+    <h1>getElementById(id)</h1>
+
+    <button onclick="handler()">Insert Image</button>
+    <div id="blk"></div>
+    <script>
+        function handler(){
+            document.getElementById("blk").innerHTML = "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSETEO63MMy4Oc6sP2a2ZX52oiY1jSA7eSPhg&s'>";
+
+        }
+    </script>
+    
+</body>
+</html>

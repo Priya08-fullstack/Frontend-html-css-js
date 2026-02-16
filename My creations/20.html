@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaBank - Smart Digital Banking</title>
+  <style>
+    /* -------- Reset -------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0b132b, #1c2541, #3a506b);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    /* -------- Header -------- */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      color: #00fff5;
+      letter-spacing: 1px;
+      animation: glow 3s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #00fff5; }
+      to { text-shadow: 0 0 25px #00fff5, 0 0 50px #00fff5; }
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      margin: 0 15px;
+      font-weight: 500;
+      position: relative;
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      width: 0%;
+      height: 2px;
+      background: #00fff5;
+      left: 0;
+      bottom: -5px;
+      transition: 0.4s;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    /* -------- Hero -------- */
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 60px;
+      background: radial-gradient(circle at top right, #00fff526, transparent 60%);
+    }
+
+    .hero-text {
+      max-width: 600px;
+      animation: slideIn 1.2s ease forwards;
+      opacity: 0;
+    }
+
+    @keyframes slideIn {
+      0% { transform: translateY(50px); opacity: 0; }
+      100% { transform: translateY(0); opacity: 1; }
+    }
+
+    .hero-text h2 {
+      font-size: 3rem;
+      color: #00fff5;
+      margin-bottom: 10px;
+      float: left;
+      
+    }
+
+    .hero-text p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 25px;
+      color: #dcdcdc;
+    }
+
+    .hero-text button {
+      padding: 12px 28px;
+      border: none;
+      background: linear-gradient(90deg, #00fff5, #0077ff);
+      color: black;
+      font-size: 1rem;
+      font-weight: bold;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero-text button:hover {
+      transform: scale(1.05);
+      background: linear-gradient(90deg, #00f5d4, #00b4d8);
+    }
+
+    .hero-img {
+      width:400px;
+      height:400px;
+      animation: float 4s ease-in-out infinite;
+      object-fit: cover;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    /* -------- Sections -------- */
+    section {
+      padding: 100px 60px;
+    }
+
+    section h2 {
+      text-align: center;
+      color: #00fff5;
+      margin-bottom: 50px;
+      font-size: 2.2rem;
+      letter-spacing: 1px;
+      position: relative;
+    }
+
+    section h2::after {
+      content: "";
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 3px;
+      background: #00fff5;
+      border-radius: 5px;
+    }
+
+    /* -------- Features (Services) -------- */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      border-radius: 20px;
+      padding: 30px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+      transition: 0.4s;
+      border: 1px solid rgba(255,255,255,0.1);
+      animation: slideUp 1.5s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 20px #00fff522;
+    }
+
+    .card h3 {
+      color: #00fff5;
+      margin-bottom: 10px;
+      font-size: 1.4rem;
+    }
+
+    .card p {
+      color: #cfcfcf;
+      font-size: 0.95rem;
+    }
+
+    /* -------- Accounts -------- */
+    .accounts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .account-box {
+      background: rgba(255,255,255,0.05);
+      border-radius: 20px;
+      padding: 40px;
+      width: 300px;
+      text-align: center;
+      transition: 0.4s;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .account-box:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 20px #00fff522;
+    }
+
+    .account-box h3 {
+      color: #00fff5;
+      margin-bottom: 15px;
+    }
+
+    .account-box ul {
+      list-style: none;
+      color: #dcdcdc;
+      line-height: 1.8;
+    }
+
+    /* -------- About -------- */
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 50px;
+      justify-content: center;
+    }
+
+    .about img {
+      width: 350px;
+      border-radius: 20px;
+      box-shadow: 0 0 30px #00fff533;
+      animation: float 5s ease-in-out infinite;
+      height: 50vh;
+      object-fit: cover;
+    }
+
+    .about-text {
+      max-width: 500px;
+    }
+
+    .about-text p {
+      line-height: 1.8;
+      color: #dcdcdc;
+      font-size: 1rem;
+      margin-bottom: 20px;
+    }
+
+    /* -------- Contact -------- */
+    .contact {
+      text-align: center;
+    }
+
+    .contact form {
+      max-width: 500px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .contact input, .contact textarea {
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.1);
+      color: white;
+      outline: none;
+      resize: none;
+    }
+
+    .contact button {
+      padding: 12px;
+      border: none;
+      border-radius: 30px;
+      background: linear-gradient(90deg, #00fff5, #0077ff);
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact button:hover {
+      transform: scale(1.05);
+    }
+
+    /* -------- Footer -------- */
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: rgba(255,255,255,0.05);
+      border-top: 1px solid rgba(255,255,255,0.1);
+      color: #9fc9ff;
+    }
+
+    /* -------- Responsive -------- */
+    @media (max-width: 800px) {
+      header{
+        height:200px;
+      }
+      .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 100px;
+        margin-top: 100px;
+      }
+      .hero-img {
+        width: 300px;
+        margin-top: 30px;
+      }
+      .about {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>NovaBank</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#accounts">Accounts</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h2>Banking Made Smarter</h2>
+      <p>Experience secure, fast, and innovative digital banking with NovaBank.  
+      Manage your finances anytime, anywhere — with confidence.</p>
+      <button>Get Started</button>
+    </div>
+    <img class="hero-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQURGUESm9pCdG7HN-CvOyDszfte_FkSgV03w&s "alt="Bank illustration">
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="features">
+      <div class="card">
+        <h3>Instant Transfers</h3>
+        <p>Send and receive funds globally within seconds with zero extra fees.</p>
+      </div>
+      <div class="card">
+        <h3>Smart Investments</h3>
+        <p>Invest in mutual funds, crypto, and more — all in one simple dashboard.</p>
+      </div>
+      <div class="card">
+        <h3>Credit & Loans</h3>
+        <p>Get personalized loan offers and instant credit approval with AI insights.</p>
+      </div>
+      <div class="card">
+        <h3>Bill Payments</h3>
+        <p>Pay all your bills — electricity, mobile, water — directly from your account.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Accounts -->
+  <section id="accounts">
+    <h2>Our Accounts</h2>
+    <div class="accounts">
+      <div class="account-box">
+        <h3>Savings Account</h3>
+        <ul>
+          <li>✔ High interest rates</li>
+          <li>✔ No hidden fees</li>
+          <li>✔ 24/7 mobile access</li>
+        </ul>
+      </div>
+      <div class="account-box">
+        <h3>Current Account</h3>
+        <ul>
+          <li>✔ Business-friendly</li>
+          <li>✔ Unlimited transactions</li>
+          <li>✔ Dedicated relationship manager</li>
+        </ul>
+      </div>
+      <div class="account-box">
+        <h3>Premium Account</h3>
+        <ul>
+          <li>✔ Priority support</li>
+          <li>✔ Custom debit card</li>
+          <li>✔ Exclusive investment tools</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About NovaBank</h2>
+    <div class="about">
+      <img src="https://lh5.googleusercontent.com/proxy/VK2ijTTGnfuaNZtDnRvg6Ku7oP9dQraWmA_ymzH1eNjkgAWh8DC0BT81KPhK_6_ntWegeBXA7h2m89RcrrdbhjvPO2PGwQcNPAF6OKNSmYQ" alt="About NovaBank">
+      <div class="about-text"><span><strong>Ajith-founder</strong></span>
+        <p>Founded in 2020, NovaBank is a next-generation digital bank built for the future.  
+        We believe in combining cutting-edge technology with human trust to redefine how people manage money.</p>
+        <p>With millions of users globally, NovaBank delivers seamless banking experiences that are fast, transparent, and secure.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact">
+      <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 NovaBank. All Rights Reserved.
+  </footer>
+
+</body>
+</html>

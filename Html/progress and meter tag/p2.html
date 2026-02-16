@@ -1,0 +1,33 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meter tag</title>
+</head>
+<body>
+    <h2>Default Meter tag</h2>
+    <meter></meter>
+
+    <h2>Static Meter tag</h2>
+    <meter value="10" min="0" max="100"></meter>
+    <p>battery Charge<meter value="10" min="0" max="100" low="20" high="60"></meter></p>
+    <p>battery Charge<meter value="40" min="0" max="100" low="20" high="60"></meter></p>
+    <p>battery Charge<meter value="90" min="0" max="100" low="20" high="60"></meter></p>
+
+
+    <h2>Dynamic Meter tag</h2>
+    <p>Battery is charging...<meter value="0" low="20" high="60" min="0" max="100" id="m1"></meter> <span id="result"></span></p>
+
+    <script>
+        var metertag = document.getElementById('m1');
+        var spanTag = document.getElementById('result');
+        function chargeHandler(){
+            metertag.value++;
+            spanTag.innerText =  metertag.value + "% charging";
+        }
+      
+        setInterval("chargeHandler()", 100);
+    </script>
+</body>
+</html>

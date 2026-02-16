@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container h2:first-child{
+            color: blue;
+            padding: 20px;
+            border: 3px solid blue;
+            width: 300px;
+            font-family: sans-serif;
+            margin-bottom: 20px;
+        }
+
+        .container h2:last-child{
+              color: red;
+            padding: 20px;
+            border: 3px solid red;
+            width: 300px;
+            font-family: sans-serif;
+            margin-bottom: 20px;
+        }
+
+        .container h2:nth-child(3){
+            color: gold;
+        }
+        .container h2:nth-child(2){
+            color: green;
+        }
+
+        ol li{
+            font-size: 2rem;
+        }
+
+        ol li:nth-child(2){
+            color: blue;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        }
+        ol li:first-child{
+            color: green;
+        }
+        ol li:last-child{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <h1>:first-child and :last-child and :nth-child(position)</h1>
+    </center>
+    <hr>
+  <div class="container">
+    <h2>This is the heading1</h2>
+    <h2>This is the heading2</h2>
+    <h2>This is the heading3</h2>
+    <h2>This is the heading4</h2>
+    <h2>This is the heading5</h2>
+  </div>
+
+  <ol>
+    <li>list item</li>
+    <li>list item</li>
+    <li>list item</li>
+    <li>list item</li>
+    <li>list item</li>
+    <li>list item</li>
+  </ol>
+</body>
+</html>

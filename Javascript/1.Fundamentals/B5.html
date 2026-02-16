@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    var a = 10;
+let b = 20;
+const c = 30;
+
+{
+    let b = 40;
+    const c = 50;
+    var a = b + c;
+    {
+        let b = 60;
+        const c = a + b;
+        var a = c - b;
+        {
+            let b = a + c;
+            const c = b - a;
+            var a = b + c;
+            console.log("P1-1.", a, b, c);
+        }
+        console.log("P1-2.", a, b, c);
+    }
+    console.log("P1-3.", a, b, c);
+}
+console.log("P1-4.", a, b, c);
+</script>
+    
+</body>
+</html>

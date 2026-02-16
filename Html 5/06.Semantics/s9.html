@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        dialog{
+            width: 3px;
+            border: none;
+            border-radius: 15px;
+            
+
+        }
+    </style>
+</head>
+<body>
+    <button>Create account</button>
+
+
+    <dialog id="dialog1">
+        <h1>Thus is the simple dialog tag</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi qui commodi quisquam blanditiis maxime enim reiciendis! Quia ab accusantium similique autem fugit nam totam tenetur, modi explicabo veritatis, aliquid repellat.</p>
+        <button onclick="closeDialog()">Close</button>
+
+
+    
+    </dialog>
+
+    <script>
+         var dialogTag = document.getElementById('dialog1');
+         
+
+         function showDialog(){
+            dialogTag.showModal()
+         }
+
+         function closeDialog(){
+            dialogTag.close()
+         }
+    </script>     
+    
+</body>
+</html>
+
+
+

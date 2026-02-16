@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         *{
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+         }
+         .hero{
+            background-color: coral;
+            padding: 4%;
+            text-align: center;
+            
+         }
+         .hero h1{
+            margin-bottom: 20px;
+            font-size: 5rem;
+         }
+         .hero button{
+            padding: 10px 20px;
+            background-color: black;
+            color: white;
+            border: none;
+            margin-top: 20px;
+            cursor: pointer;
+         }
+         button:hover{
+            opacity: 0.8;
+         }
+         @media(max-width:600px){
+            .hero{
+                background-color: black;
+                color: white;
+            }
+            .hero h1{
+                font-size: 2.5rem;
+            }
+            .hero button{
+                background-color: white;
+                color: black;
+                width: 80%;
+            }
+
+         }
+        @media(max-width:400px){
+            .hero h1{
+                font-size: 1.5rem;
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <h1>Single background color</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Itaque quasi sapiente eos, ad at exercitationem fugiat beatae quibusdam provident aliquid cupiditate ipsam debitis dolores omnis magnam libero, iste reprehenderit veritatis.</p>
+
+    
+    <button>Click</button>
+    </section>
+</body>
+</html>

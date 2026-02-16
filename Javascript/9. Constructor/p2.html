@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>string methods of date constructor</h1>
+
+    <script>
+        var today = new Date();
+        console.log('today =', today);
+
+        documemt.writeln(`<h3> ${ today.toDateString() } </h3>`);
+        documemt.writeln(`<h3> ${ today.toLocalDateString() } </h3>`);
+
+        documemt.writeln(`<h3> ${ today.toTimeString() } </h3>`);
+        documemt.writeln(`<h3> ${ today.toLocalTimeString() } </h3>`);
+
+        documemt.writeln(`<h3> ${ Date.now() } ms </h3>`);
+  </script>
+</body>
+</html>

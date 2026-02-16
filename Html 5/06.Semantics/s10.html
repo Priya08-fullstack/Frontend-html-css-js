@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.popup {
+  width: 600px;
+  height: auto;
+  background: #fff;
+  display: flex;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+  margin: 50px auto;
+}
+
+
+.popup-left {
+  background: #3a2a78; /* dark purple shade */
+  color: #fff;
+  flex: 1;
+  text-align: center;
+  padding: 40px 20px;
+}
+.popup-left h2 {
+  font-size: 20px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+.popup-left hr {
+  border: 0;
+  height: 1px;
+  background: #fff;
+  width: 50px;
+  margin: 10px auto;
+}
+.popup-left h1 {
+  font-size: 50px;
+  line-height: 1.2;
+  margin-top: 20px;
+}
+
+
+.right {
+  flex: 1.2;
+  padding: 30px;
+  position: relative;
+}
+.close-btn {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #555;
+}
+.unlock-text {
+  font-size: 14px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+.email-input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.checkbox {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  margin-bottom: 15px;
+  color: #555;
+}
+.checkbox input {
+  margin-right: 5px;
+}
+.offer-btn {
+  width: 100%;
+  padding: 12px;
+  background: #00c1a5;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+.no-thanks {
+  text-align: center;
+  font-size: 12px;
+  color: #888;
+  cursor: pointer;
+}
+
+    </style>
+    
+
+    <dialog id="dialog1">
+        <div class="left">
+            <div class="popup-left">
+                <h2>SPRING SALE</h2>
+                <hr>
+                <h1>40%<br>OFF</h1>
+            </div>
+            <div class="right">
+                <span time="close-btn">&times;</span>
+                <p class="unlock-text">ENTER BELOW TO UNLOCK</p>
+                <input type="email" placeholder="Enter email address" class="email-input">
+                <div class="checkbox">
+                    <input type="checkbox" id="offers">
+                    <label for="offers">Yes,i'd like to receive news and special offers.</label>
+                    <button class="offer.btn">GET MY 40% OFF</button>
+                    <p class="no-thanks"></p>
+                </div>
+
+                </p>
+            </div>
+        </div>
+
+    </dialog>
+</head>
+<body>
+    
+</body>
+</html>

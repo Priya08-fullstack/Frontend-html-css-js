@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>Inserting multiple graphics in a same canvas</h1>
+    </center>
+    <hr>
+
+     <canvas id="canvas2" width="400" height="400" style=" border: 2px solid #0c0c0c;"></canvas>
+
+
+
+       <script>
+        var canvas2 = document.getElementById('canvas2').getContext('2d');
+
+        //graphic1 in same canvas
+        canvas2.beginPath();
+        canvas2.fillStyle="red";
+        canvas2.arc(100, 100, 50, 0, 6.28);
+        canvas2.fill();
+        canvas2.closePath();
+
+        //graphic2 in same canvas
+        canvas2.beginPath();
+        canvas2.fillStyle = "green";
+        canvas2.fillRect(100, 100, 200, 100);
+        canvas2.closePath();
+
+        //graphic3 in same canvas
+        canvas2.beginPath();
+        canvas2.fillStyle="red";
+        canvas2.arc(300, 200, 50, 0, 6.28);
+        canvas2.fill();
+        canvas2.closePath();
+       </script>
+</body>
+</html>

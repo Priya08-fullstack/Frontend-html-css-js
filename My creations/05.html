@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffee Bliss Café</title>
+
+<style>
+/* 🌅 Basic page style */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(120deg, #3e2723, #6d4c41, #a1887f);
+  color: #fffde7;
+  overflow-x: hidden;
+}
+
+/* 🌟 Navigation Bar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(8px);
+  padding: 15px 60px;
+  position: sticky;
+  top: 0;
+  border-bottom: 2px solid #ffcc80;
+}
+
+nav h2 {
+  color: #ffcc80;
+  float:left;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff3e0;
+  transition: 0.3s;
+  cursor: pointer; /* 🎯 cursor property */
+}
+
+nav ul li a:hover {
+  color: #ffb74d;
+  text-shadow: 0 0 10px #ffcc80;
+}
+
+/* ☕ Hero Section */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #ffcc80;
+  margin: 0;
+}
+
+.hero p {
+  font-size: 1.1rem;
+}
+
+/* ☕ Floating Coffee Cup Animation */
+.coffee-cup {
+  width: 130px;
+  height: 130px;
+  margin: 40px auto;
+  background: url('https://cdn-icons-png.flaticon.com/512/924/924514.png') no-repeat center/contain;
+  transition: 0.7s;
+  outline: 3px solid#ffb74d; /* 🎯 outline property */
+  outline-offset: 5px;
+  border-radius: 50%;
+  cursor: grab;
+}
+.coffee-cup:hover{
+            border: 3px solid#ffb74d; 
+            outline-width: 25px;
+            outline-color: #d37d0560(26, 17, 193, 0.7);
+        
+
+        }
+
+
+
+/* 🍰 Menu Section */
+.menu {
+  overflow: hidden;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.card {
+  float: left; /* 🎯 float property */
+  width: 28%;
+  margin: 20px 2%;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 15px;
+  box-sizing: border-box; /* 🎯 box model property */
+  transition: 0.3s;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  border: 2px solid #ffcc80; /* 🎯 box model border */
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #ffcc80;
+  cursor: pointer; /* 🎯 cursor property */
+}
+
+.card h3 {
+  color: #ffcc80;
+}
+
+/* 🍩 Coffee Price Table */
+.price-table {
+  clear: both;
+  margin: 60px auto;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  border-collapse: collapse;
+  width: 80%;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid #ffcc80;
+}
+
+
+
+
+.price-table th, .price-table td {
+  border: 1px solid #ffcc80;
+  padding: 12px 18px;
+  text-align: center;
+}
+
+.price-table th{
+  background-color: rgba(0,0,0,0.3);
+  color: #ffecb3;
+}.coffee-offers {
+  width: 80%;
+  margin: 40px auto;
+  border-collapse: collapse;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.coffee-offers th, .coffee-offers td {
+  padding: 12px 15px;
+  border: 2px solid #ffcc80;
+  color: #fffde7;
+  border-radius: 8px;
+}
+
+.coffee-offers th {
+  background-color: #ffcc80;
+  color: #3e2723;
+}
+
+/* Highlight available offers */
+.coffee-offers td:nth-child(2) {
+  background: rgba(255, 183, 77, 0.2);
+}
+
+/* Hide offers on specific days using nth-child */
+/* tbody tr:nth-child(2) = Tuesday
+   tbody tr:nth-child(4) = Thursday
+   tbody tr:nth-child(7) = Sunday */
+.coffee-offers tbody tr:nth-child(2) td:nth-child(2),
+.coffee-offers tbody tr:nth-child(4) td:nth-child(2),
+.coffee-offers tbody tr:nth-child(7) td:nth-child(2) {
+  display: none; /* hide offers for these days */
+}
+
+/* 👣 Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.4);
+  color: #ffecb3;
+  margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+
+<nav>
+  <h2>Brew Cafe ☕</h2>
+  <ul>
+    <li><a>Home</a></li>
+    <li><a>Menu</a></li>
+    <li><a>About</a></li>
+    <li><a>Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ☕ Hero Section -->
+<section class="hero">
+  <h1>Welcome to Brew Café</h1>
+  <p>Freshly brewed happiness in every cup!</p>
+  <div class="coffee-cup"></div>
+</section>
+
+<!-- 🍰 Menu Section -->
+<section class="menu">
+  <div class="card">
+    <img src="https://sumatocoffee.com/cdn/shop/articles/espresso_d93cf1fb-0d4d-4da2-877f-c8226560ea4a.png?v=1758145494&width=640" alt="Espresso">
+    <h3>Espresso</h3>
+    <p>Strong and energizing to kickstart your day.</p>
+  </div>
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAVt__A8bvTk9UbAp6N28awtRlQjJxssNuLA&s" alt="Cappuccino">
+    <h3>Cappuccino</h3>
+    <p>Rich milk foam and a sprinkle of cocoa.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://thebigmansworld.com/wp-content/uploads/2021/03/oat-milk-latte4.jpg" alt="Latte">
+    <h3>Latte</h3>
+    <p>Smooth blend of espresso and steamed milk.</p>
+  </div>
+</section>
+
+<!-- 💰 Coffee Price Table -->
+ 
+<table class="price-table">
+    <h3 style=" color: antiquewhite; text-align: center; outline: #3e2723; font-family: cursive; font-size: 1.6rem; text-decoration: underline;">Coffee price overview</h3>
+
+  <tr>
+    <th>Coffee Type</th>
+    <th>Size</th>
+    <th>Price (₹)</th>
+  </tr>
+  <tr>
+    <td>Espresso</td>
+    <td>Small</td>
+    <td>80</td>
+  </tr>
+  <tr>
+    <td>Cappuccino</td>
+    <td>Medium</td>
+    <td>120</td>
+  </tr>
+  <tr>
+    <td>Latte</td>
+    <td>Large</td>
+    <td>150</td>
+  </tr>
+</table>
+<table class="coffee-offers">
+  <thead>
+    <tr>
+      <th>Day</th>
+      <th>Offer</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Monday</td>
+      <td>Buy 1 Get 1 Free</td>
+    </tr>
+    <tr>
+      <td>Tuesday</td>
+      <td>20% Off Cappuccino</td>
+    </tr>
+    <tr>
+      <td>Wednesday</td>
+      <td>Free Cookie with Latte</td>
+    </tr>
+    <tr>
+      <td>Thursday</td>
+      <td>Espresso Special ₹70</td>
+    </tr>
+    <tr>
+      <td>Friday</td>
+      <td>Buy 2 Get 1 Free</td>
+    </tr>
+    <tr>
+      <td>Saturday</td>
+      <td>Cappuccino ₹100</td>
+    </tr>
+    <tr>
+      <td>Sunday</td>
+      <td>Latte ₹120</td>
+    </tr>
+  </tbody>
+</table>
+
+<footer>
+  © 2025 BrewCafé | Crafted with ❤️ by Priyanka
+</footer>
+
+</body>
+</html>

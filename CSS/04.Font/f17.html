@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Priyanka's Story World</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Bitcount+Ink:wght@100..900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+    body{
+        background-color:  rgb(189, 155, 221);
+        font-family: cursive;
+        margin: 0;
+        padding: 0;
+        background-image: url(https://static.vecteezy.com/system/resources/thumbnails/041/390/436/small/ai-generated-vintage-open-book-on-textured-background-photo.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        height: 1000vh;
+  }
+  
+    header{
+    background-color: white;
+    font-family: "Dancing Script", cursive;
+        
+    padding: 20px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 30px;
+    width:80%;
+    margin-left: 160px;
+    
+    justify-content: center;
+    
+    
+              border: 20px solid rgb(88, 63, 63);
+              
+           
+  }
+  nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  nav a:hover {
+    text-decoration: underline;
+  }
+  main {
+    padding: 20px;
+    max-width: 600px;
+    margin: auto;
+  }
+  .story-list, .story-page,.story-page1 {
+    display: none;
+  }
+  .story-list.active, .story-page.active {
+    display: block;}
+    story-list.active, .story-page.active {
+    display: block;
+  }
+  .story {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  .story button {
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: #6a0dad;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .story-page{
+    background-image: url(https://t4.ftcdn.net/jpg/00/22/56/07/360_F_22560741_69yMhsfAa5hndN8UxMTp2bhvkSqDPjCM.jpg);
+    width: 100vh;
+    height: 100vh;
+    background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        align-items: center;
+      
+        
+        justify-content: center;
+        
+
+
+    
+       border-radius: 10px 20px 30px 50px; /*top right bottom left*/
+        /* border-radius: 100px;  all sides border radius*/
+       
+       border: 15px solid red;
+            /* border-image: url('https://img.pikbest.com/origin/08/95/84/26EpIkbEsTUby.jpg!sw800') 30 round stretch; */
+            border-image-width: 15px;
+            border-image: url(https://img.pikbest.com/origin/08/95/84/26EpIkbEsTUby.jpg!sw800) 30;
+            /* border-image-slice: fill; */
+            border-image-repeat: round stretch;
+
+            /* border-image-outset: 30; */
+        }
+       
+       
+
+       
+       .story-page,p{
+        text-align: center;
+        font-weight: 50;
+        font-size: 10px;
+        margin-top: 50;
+        letter-spacing: 4px;
+        word-spacing: 6px;
+       }
+       .story-page,h3{
+        margin-top: 100px;
+        font-weight: 700;
+       }
+       
+  
+  .story button:hover {
+    background: #4b006e;
+  }
+  footer {
+    
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Priyanka's Story World</h1>
+  <nav>
+    <a onclick="showHome()">Home</a>
+    <a onclick="showStory()">Story</a>
+  </nav>
+</header>
+
+<main>
+  <!-- Home Page -->
+  <div id="home" class="story-list active">
+    <div class="story">
+      <h2>The milkmaid and her pail</h2>
+      
+      <button onclick="showStory()">Read More</button>
+    </div>
+    <div class="story">
+      <h2> The Woodcutter and the Axee</h2>
+      
+      <button onclick="showStory()">Read More</button>
+    </div>
+  </div>
+
+  <!-- Story Page -->
+  <div id="story" class="story-page">
+    <h3> <br>The Milkmaid and Her Pail</h3>
+<p>The Milkmaid and Her Pail- Moral Stories for Kids
+Molly was a milkmaid whose job was to milk cows and sell milk. She used to daydream about the things she would buy with the money that she did not have right now. One day she was going to the market carrying her pail full of milk. As she was on her way, she saw a chicken and started daydreaming about buying a chicken and selling her eggs. She started to dream those other milkmaids would be very jealous of the things Molly got from selling eggs and milk. And, then she spilt all the milk from the pail in the excitement of her dream. She went back to her home with an empty pail and no money with her. Her mother asked her the reason behind this incident. Molly told her the whole story whereafter her mother preached that she should not count her chickens until they hatched.<br>
+
+Moral: This story teaches that we should not daydream but rather take realistic action towards our goals. </p>
+    <button onclick="showHome()">Back to Home</button>
+  </div>
+  <div id="story" class="story-page">
+    <h3> <br>4. The Woodcutter and the Axe- One of the Small Stories with Moral
+A woodcutter lived happily in a village. Each day, he diligently earned his living by cutting wood from the forest and selling it to the merchant. One day, he was busy while cutting a piece of wood. But the axe sipped off his hands and fell into the lake underneath.
+
+The poor woodcutter cried. He was upset and prayed to God. Suddenly the Goddess appeared and asked him, “Son, why are you so upset?”
+
+Next in this story for kids, the woodcutter replied, ‘Mother! My axe fell into the water. Please help me to get it back!’.
+
+Again the woodcutter denied. Finally, the Goddess got his iron axe from the water and asked him, “Is this the one?”
+
+The woodcutter thanked the Goddess for her kindness. The Goddess was highly impressed with the honesty of the poor woodcutter. She rewarded him with both the valuable axes along with his own!<br>
+
+Takeaway (short stories with morals) – We must always choose to be honest in all conditions.</h3>
+<button onclick="showHome()">Back to Home</button>
+
+
+
+
+</div>
+
+
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2025 Priyanka's Story World</p>
+</footer>
+
+<script>
+  function showStory() {
+    document.getElementById('home').classList.remove('active');
+    document.getElementById('story').classList.add('active');
+  }
+
+  function showHome() {
+    document.getElementById('story').classList.remove('active');
+    document.getElementById('home').classList.add('active');
+  }
+</script>
+
+</body>
+</html>
+

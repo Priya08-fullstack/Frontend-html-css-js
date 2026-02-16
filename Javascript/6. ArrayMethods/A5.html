@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon Prime</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #141414;
+      color: white;
+      font-family: 'Poppins', sans-serif;
+    }
+    .movie-card {
+      background-color: #1f1f1f;
+      border: none;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+      border-radius: 30px;
+      border: solid 1px rgba(255, 255, 255, 0.439);
+    }
+    .movie-card:hover {
+      transform: scale(1.05);
+    }
+    .movie-img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+    .btn-danger {
+      background-color: #385089;
+      border: none;
+    }
+    .btn-danger:hover {
+      background-color: #063fb012;
+    }
+    @media(max-width:768px){
+            body{
+            grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+         @media(max-width:528px){
+            body{
+            grid-template-columns: repeat(2, 1fr);
+            }
+        }
+  </style>
+</head>
+<body class="p-4">
+  <center><h1 class="mb-5 text-primary">🎬 Amazon Prime</h1></center>
+
+  <div class="container">
+    <div id="movieContainer" class="row g-4"></div>
+  </div>
+
+  <script>
+    // 🎞️ Array of movie objects
+    const movies = [
+      {
+        title: "Kantara-1",
+        description: "A mystical tale blending folklore and divine power.",
+        poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSidQRmPiMiESrYKPa0VSgQhPmYPLwBdYZDiuT8sNYt841ZjImK-AYQLRNsp4U7ksvCsM7Eb10ZEy39w5tQGexgaUUnIEydRfNNQGJXGQ&s=10"
+      },
+      {
+        title: "KGF Chapter 2",
+        description: "Rocky Bhai rises against all odds to rule Kolar Gold Fields.",
+        poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs5Vo2OulSEXWfroqvIjx0VvYqYjVGLaUHUsfHV7laaYxIQ7qFvkQGD_eao-dt0eIM-JJHag&s=10"
+      },
+      {
+        title: "Leo",
+        description: "A café owner’s dark past resurfaces in this high-octane thriller.",
+        poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZorcQ8q5HnwPB8MfA2I7-_BLk92pyAYlV5GPh9RvyznAjCBCzHs7LwdNVnJ3eELehoQSk&s=10"
+      },
+      {
+        title: "RRR",
+        description: "Two revolutionaries unite in a fight against colonial oppression.",
+        poster: "https://upload.wikimedia.org/wikipedia/en/thumb/d/d7/RRR_Poster.jpg/250px-RRR_Poster.jpg"
+      },
+      {
+        title: "Pushpa: The Rise",
+        description: "A story of power, ambition, and the red sandalwood smuggling world.",
+        poster: "https://static.toiimg.com/thumb/msid-87713870,imgsize-88752,width-400,resizemode-4/87713870.jpg"
+      },
+      {
+        title:"Baby John",
+        description:"A former cop hiding with his daughter is forced to face his violent past when danger returns",
+        poster:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3nWQG-sy9RokrJYUQsCWQvLo4FkOFC8LqaMONG96wpY8sfFIdcgDb8GOdSaxBGXtoNMLl&s=10"
+      },
+      {
+        title:"Chhaava",
+        description:"A powerful tale of warrior king Sambhaji Maharaj's bravery and sacrifice.",
+        poster:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0IfyAU2VKhi9idE-H29QfleuY1PmgTbmoKsk9ixU-GtYxSSLL8IUKA2wZ6x6ubTEwg7iQ&s=10"
+      },
+      {
+       title:"Coolie",
+       description:"A high-octane action drama where Rajinikanth plays a coolie who rises against corruption and injustice.",
+       poster:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfanrsl0O_GdH2Ps_CaCJ-MJhgSTVkD8wkXxhyXzHgP9w6zDxY7UZXjjhKsdr5N2al28ifQKs2LmKfzXg1bpgDhqeRLh5zxH_F8xHvKDE&s=10"
+
+      },
+      {
+        title:"Su From So",
+        description:"A light supernatural comedy-drama about a carefree young man whose innocent crush spirals into hilarious gost-rumor",
+        poster:"https://upload.wikimedia.org/wikipedia/en/a/a3/Su_From_So.jpg"
+      },
+      {
+        title:"Lokah",
+        description:"Fantasy-superhero epic in Malayalam. A mysterious women arrives and enters a gang",
+        poster:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTovxvZdiqAQ0s_SdBVneMbP_wtMGLAegqY8aT8SSYwzcCYx97q169M33Xc_78eOMfYnseo&s=10"
+      },
+      {
+        title:"Empuraan",
+        description:"The sequel to lucifer, it sees secret power games and dark conspiracies in an underworld-rules universe",
+        poster:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiKWspWcTLbzm2yIisQjExezQ_cWVcFXL7FQig1qKsyfLiW2HaNSXPnlYghGkAQX8HruYA&s=10"
+
+      },
+      {
+        title:"Maadeva",
+        description:"Set in the 1980s, an old-school action drama about a hangman's loneliness and the weight of his solitary burden",
+        poster:"https://m.media-amazon.com/images/S/pv-target-images/31c8973fd7a3aeb324574ee4bce77ec65b86eb5172de9c18889c99de7ea78f23._SX1080_FMpng_.png"
+
+      },
+      {
+        title:"The accountant2",
+        description:"Ben Affleck returns as Christian Wolff-a math genius and contract killer forced back into a dangerous web of espionage and crime",
+        poster:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnvZiu1FCZJ69_KqhOqnVT5vbWM2-0IPNNMQ&s"
+      },
+      {
+        title:"Choo Mantar",
+        description:"A paranormal expert and his quirky team explore the haunted Morgan aHouse in search of treasure",
+        poster:"https://m.media-amazon.com/images/M/MV5BYmRjMjYzZjQtMTA4OS00NWU3LWJhZjMtZTQ1MjI2YWE3NGVjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+      },
+      {
+        title:"Yamakaathaghi",
+        description:"Set in Rural village near Thanjavur:The daughter of a rigid village leader dies under mysterious circumstances",
+        poster:"https://xstreamcp-assets-msp.streamready.in/assets/AHA/MOVIE/67fc1422c94a5660d4342a23/images/SQUARE/0-1x1.jpg"
+      },
+      {
+        title:"Wicked(part1)",
+        description:"The untold story od the witches of Oz-before Dorothy arrived. Elphaba and Glinda's friendship, rivalry, and destiny unfold in this vibrant musical",
+        poster:"https://images.moviesanywhere.com/a8f35d7a8aa2670c4de0c5d779b98e4d/896d0b12-9ebf-4064-a121-f4294531c9c6.jpg"
+
+      },
+
+      
+    ];
+
+    // 🎬 Dynamically display movie cards
+    const container = document.getElementById('movieContainer');
+    for (let movie of movies) {
+      container.innerHTML += `
+        <div class="col-md-4 col-lg-3">
+          <div class="card movie-card h-100">
+            <img src="${movie.poster}" class="movie-img" alt="${movie.title}">
+            <div class="card-body">
+              <h5 class="card-title text-warning">${movie.title}</h5>
+              <p class="card-text text-light">${movie.description}</p>
+            </div>
+            <div class="card-footer d-flex justify-content-between">
+              <button class="btn btn-danger btn-sm w-90 rounded-pill">▶ Watch Now</button>
+              <button class="btn btn-outline-light btn-sm w-90 rounded-pill">+ Add to List</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+  </script>
+</body>
+</html>

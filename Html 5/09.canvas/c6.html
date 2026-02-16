@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<center>
+    <canvas id="profile" width="500" height="500" style="border: 2px solid #ccc;"></canvas>
+
+</center>
+
+
+    <script>
+        var canvas1 = document.getElementById('profile').getContext('2d');
+        canvas1.moveTo(100, 200);
+        canvas1.lineTo(100, 80);
+        canvas1.lineTo(350, 80);
+        canvas1.lineTo(350, 200);
+        canvas1.lineTo(100, 200);
+
+        canvas1.moveTo(120, 180);
+        canvas1.lineTo(120, 100)
+        canvas1.lineTo(330, 100)
+        canvas1.lineTo(330, 180)
+        canvas1.lineTo(120, 180)
+
+        canvas1.moveTo(100, 200);
+        canvas1.lineTo(20, 280)
+        canvas1.lineTo(280, 280)
+        canvas1.lineTo(350, 200)
+        canvas1.lineTo(350, 220)
+        canvas1.lineTo(280, 300)
+        canvas1.lineTo(280, 280)
+        canvas1.lineTo(280, 300)
+        canvas1.lineTo(20, 300)
+        canvas1.lineTo(20, 280)
+        canvas1.stroke();
+    </script>
+</body>
+</html>

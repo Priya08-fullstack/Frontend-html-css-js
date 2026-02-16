@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>childCare Hospital</title>
+  
+        <style>
+            
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      display: flex;
+      height: 100vh;
+    
+      
+    }
+
+    /* Sidebar Navigation */
+    nav {
+      width: 250px;
+      background-color: #530953;
+      color: white;
+       display: block;
+      margin: 20px;
+      align-items: center;
+      padding: 20px 10px;
+    }
+
+    nav h2 {
+      margin-bottom: 30px;
+      font-size: 22px;
+      text-align: center;
+      color: aqua;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      background-color: rgba(255,255,255,0.1);
+      width: 100%;
+      text-align: center;
+      padding: 10px 0;
+      border-radius: 6px;
+      margin-top: 80px;
+      transition: background 0.3s;
+      display: block;
+      font-variant: small-caps;
+    }
+
+    nav a:hover {
+      background-color: rgba(255,255,255,0.3);
+      border-bottom: 2px solid orange;
+    }
+    nav a:focus{
+      background-color: rgb(37, 37, 54);
+      color: #f4f8fb;
+      border-bottom: 2px solid orange;
+    }
+
+    /* Main Content Area */
+    main {
+      flex: 1;
+      padding: 40px;
+      overflow-y: auto;
+    }
+
+    header {
+      font-size: 28px;
+      color: #003366;
+      margin-bottom: 20px;
+    }
+
+    section {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      height: 100vh;
+      font-weight: 500;
+    }
+
+    section h3 {
+      color: #0066cc;
+      margin-bottom: 10px;
+    }
+
+    section p {
+      color: #333;
+      line-height: 1.6;
+    }
+    .container{
+            
+            padding: 4%;
+          
+            gap: 20px;
+            width: 150vh;
+            height: 100vh;
+            text-decoration: none;
+        }
+        .container h1{
+          font-family: Arial, Helvetica, sans-serif;
+          color: rgb(52, 107, 52);
+        }
+        .container h2{
+          font-size: 4rem;
+          color: goldenrod;
+        }
+        
+
+        .main1, .main2,  form{
+          width:159vh;
+          height: 100vh;
+          text-align: center;
+          font-size:2rem;
+          padding: 20px;
+          text-decoration: none;
+      
+        
+          border:none;
+        }
+        .main4{
+          width:159vh;
+          height: 60vh;
+          text-align: center;
+          font-size:2rem;
+          padding: 20px;
+
+        }
+        form{
+                
+                width: 50%;
+                height: 100%;
+                margin: auto;
+                margin-top: 30px;
+                padding: 30px;
+
+                font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                border-bottom: 3px solid;
+                box-shadow: 0px 0px 10px rgb(206, 203, 203);
+                
+            display: flex;
+            flex-direction: column;
+            font-size: 1.2rem;
+          
+        }
+        form input{
+          font-size: 0.9rem;
+          padding: 5px;
+          border-radius: 6px;
+          border: 1px solid grey;
+          margin-top: 10px;
+
+        }
+        
+
+        button{
+          width:50%;
+          height: 50px;
+          background-color: #481f5f;
+          color: white;
+          align-items: center;
+          margin-left: 200px;
+          margin-top: 20px;
+          border-radius: 10px;
+        }
+        .main3{
+
+          width:150vh;
+          height: 100vh;
+          text-align: center;
+          font-size: 1.5rem;
+        }
+        .main3 ul{
+          list-style: none;
+        }
+      
+        
+        .container div{
+            background-color: white;
+            padding: 20px;
+            font-family: sans-serif;
+            
+        }
+      
+            
+        
+  </style>
+</head>
+<body>
+  <nav>
+    <h2>"We Heartly Welcome 🙏"</h2>
+    <ul>
+    
+    <a href="#home" ">🏠 Home</a> 
+    <a href="#about us" >🩺 About Us</a>
+   
+    <a href="#departments">🏥 Departments</a>
+    
+    <a href="#contact" >📞Contact</a>
+  
+    
+
+  
+    </ul>
+  </nav>
+
+  <main>
+     <section class="container">
+      <h1>Childcare Hospital</h1>
+      <div class="main1">
+        <div id="home">
+          <img src="logo2.jpg" alt="profile">
+            <h1>Home</h1>
+            <p>"Nurturing health,one tiny heartbeat at a time"-Since 2010</p>
+        </div>
+      </div>
+      <div class="main2">
+        <div id="about us">
+              <h1>About us</h1>
+            <p>At Little Hearts, we understand that every child is unique. That’s why we combine compassion, expertise, and modern medical technology to create personalized care plans that help children recover faster and grow healthier.<br>
+
+Our facilities are designed to make both children and parents feel comfortable — with colorful play areas, warm interiors, and caring staff who treat every child like family.<br>
+
+We believe in not just treating illnesses, but nurturing lifelong wellness. Because every heartbeat matters — and every child deserves the best start in life. 💖
+.</p>
+        </div>
+      </div>
+        <div id="departments">
+          <div class="main3">
+              <h1>Departments</h1>
+              
+<h2>🏥 Departments at Little Hearts Child Care Hospital</h2>
+<ul>
+
+<li>🧸 1. Pediatrics</li>
+
+<p>Comprehensive medical care for infants, children, and teenagers — from regular check-ups to treating childhood illnesses.</p>
+
+<li>👶 2. Neonatology</li>
+
+<p>Specialized care for newborns, especially premature or low birth-weight babies, with advanced NICU facilities.</p>
+
+<li>💉 3. Immunization & Vaccination</li>
+
+<p>Routine and special immunization programs to protect children from preventable diseases.</p>
+
+<li>🫁 4. Pediatric Pulmonology</li>
+
+<p>Diagnosis and treatment of asthma, allergies, and other respiratory problems in children.</p>
+
+<li>❤️ 5. Pediatric Cardiology</li>
+
+<p>Expert evaluation and management of congenital and acquired heart conditions in children.</p>
+
+
+
+<li>👁️ 8. Pediatric Ophthalmology</li>
+
+<p>Eye care services including vision testing, squint correction, and treatment for eye infections in children.</p>
+
+</ul>
+
+
+
+        </div>
+        </div>
+        <div id="contact">
+              <section id="contact">
+                <div class="main4">
+      <h3>Contact Us</h3>
+      <form>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+        <label for="subject">Subject:</label>
+        <input type="text" id="subject" placeholder="Enter subject">
+
+        <label for="message">Message:</label>
+        <textarea id="message" placeholder="Write your message here..."></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+                </div>
+        </div>
+        
+              
+    </section>
+  </main>
+</body>
+</html>
+    
+                

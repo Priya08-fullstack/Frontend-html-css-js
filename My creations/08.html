@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <h1>CHILDRENS HOSPITAL</h1>
+    
+    <p> A visual represention of the growth of our hospital since 2010</p>
+    <h2>Overview</h2>
+        
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <style>
+            .card{
+                width: 60%;
+                border: 1px solid #a37474;
+                margin: auto;
+                margin-top: 40px;
+                
+            }
+            h1{
+                text-align: center;
+                color: darkcyan;
+                font-size: 1.8rem;
+                -webkit-text-stroke: 5px solid black;
+            }
+            h2{
+                color: rgb(63, 57, 57);
+                text-align: center;
+                text-decoration: 2px solid black  underline;
+                
+            }
+            p{
+                text-align: center;
+                color: rgb(100, 75, 44);
+                font-size: 1.6rem;
+            }
+            bubble{
+                r: 100px;
+            }
+        </style>
+</head>
+<body>
+    
+    <div class="card">
+        <canvas id="myChart"></canvas>
+    </div>
+
+
+    <script>
+        const ctx = document.getElementById('myChart').getContext('2d');
+        const myChart = new Chart(ctx, {
+        type: 'bubble', // or 'line', 'pie', 'doughnut', etc.
+        data: {
+            labels: ['2010', '2015', '2017', '2020', '2023', '2025'],
+            datasets: [{
+                label: '# of Votes',
+                data: [10, 35, 50, 75, 90, 100],
+                backgroundColor: [
+                    'rgba(255, 99, 132, 0.2)',
+                    'rgba(54, 162, 235, 0.2)',
+                    // ... more colors
+                ],
+                borderColor: [
+                   'rgba(255, 99, 132, 1)',
+                    'rgba(54, 162, 235, 1)',
+                ],
+                borderWidth: 5
+            }]
+        },
+        options: {
+            scales: {
+                y: {
+                    beginAtZero: true
+                }
+            }
+        }
+    });
+    </script>
+    
+</body>
+</html>

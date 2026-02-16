@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <center>
+            <h1>This is CANVAS TAG</h1>
+            <p>
+                The HTML canvas element provides HTML a bitmaps surface to work with. It is used to draw graphics on the web page.
+                The <b>HTML 5 canvas tag</b> is used to draw graphics using scripting language like JavaScript.
+            </p>
+        </center>
+        <hr>
+
+        <hr>
+
+        <canvas id="canvas2" width="400" height="400" style=" border: 2px solid #0c0c0c;"></canvas>
+
+
+        <script>
+            var canvas2 = document.getElementById('canvas2').getContext('2d');
+
+            //circle
+            canvas2.fillStyle = "green"; //background-color
+            // canvas2.arc(100, 100, 90, 0, 2*Math.PI); //x-axis, y-axis, radius, starting point, 2*PI value
+            // canvas2.arc(100, 100, 90, 0, 2*3.14); //x-axis, y-axis, radius, starting point, 2*PI value
+            // canvas2.arc(100, 100, 90, 0, 3.14); //x-axis, y-axis, radius, starting point, 2*PI value
+            canvas2.arc(100, 100, 90, 0, 6.28); //x-axis, y-axis, radius, starting point, 2*PI value
+            canvas2.fill();
+
+        </script>
+</body>
+</html>
+
+

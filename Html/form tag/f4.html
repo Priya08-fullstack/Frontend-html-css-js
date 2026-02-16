@@ -1,0 +1,94 @@
+<html>
+    <head>
+        <title>HTML FORM</title>
+        <style>
+            body{
+                background-color: rgb(25, 27, 27);
+              
+                margin: 50px auto;
+                margin-top: 30px;
+                padding: 20px;
+
+                font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+             
+                
+                background-image:url("html3.jpg");
+                background-position: cover;
+                background-size: cover;
+
+            }
+            form{
+                background-color: rgb(53, 71, 65);
+                color: rgb(209, 190, 190);
+                width: 600px;
+                padding: 20px;
+                margin: auto;
+                border-radius: 5px;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                
+            }
+            input{
+                width: 100%;
+                padding: 5px;
+                margin-bottom: 10px;
+                margin-top: 5px;
+                border: none;
+                outline: none;
+                border: 1px solid rgb(206, 203, 203);
+                border-radius: 5px;
+                cursor: pointer;
+                padding: 10px;
+
+
+
+            }
+            
+        
+
+            
+            h2{
+                margin: 0;
+            }
+            input:hover{
+                border: 1px solid orange;
+                background-color: rgb(184, 175, 175);
+            }
+            button{
+                border: none;
+                padding: 10px;
+                border-radius: 5px;
+                cursor: pointer;
+            
+
+            }
+            input[type="radio"]{
+                width: fit-content;
+            }
+        </style>
+    </head>
+    <body>
+            <form>
+                 <h1>Registration Form</h1>
+                 <br>
+                 <label for="username">Username</label>
+            <input type="text" id="Username"  name="username" placeholder="Enter your name" required minlength="6" maxlength="10" value="123" >
+            <label for="email">Email address</label>
+            <input type="email" id="email"  placeholder="example@gmail.com" required name="email">
+            <label for="birthday">birthday</label>
+            <input type="date" id="birthday" placeholder="08-08-2005" required minlength="10">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="birthday"  name="phone" placeholder="+91 000-000-00"  required minlength>
+            <p>Gender</p>
+            <label for="male">Male</label><br>
+
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="Female">Female</label><br>
+            <input type="radio" id="Female" name="gender" value="female">
+            <label for="other">other</label><br>
+            <input type="radio" id="other" name="gender" value="other">
+            
+             <button type="Submit" class="btn1">submit</button>
+            </form>
+           
+    </body>
+</html>

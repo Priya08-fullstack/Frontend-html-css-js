@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Priyanka's Story World</title>
+<style>
+     @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Bitcount+Ink:wght@100..900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+    body{
+        background-color:  rgb(189, 155, 221);
+        font-family: cursive;
+        margin: 0;
+        padding: 0;
+        background-image: url(https://static.vecteezy.com/system/resources/thumbnails/041/390/436/small/ai-generated-vintage-open-book-on-textured-background-photo.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        height: 100vh;
+    
+        
+    }
+
+header{
+    background-color: white;
+    font-family: "Dancing Script", cursive;
+        
+    padding: 20px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 30px;
+    width:80%;
+    margin-left: 160px;
+    
+    justify-content: center;
+    
+    
+              border: 20px solid rgb(88, 63, 63);
+              
+           
+        }
+         nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  nav a:hover {
+    text-decoration: underline;
+  }
+  main {
+    padding: 20px;
+
+    margin: auto;
+  }
+  .story-list,.story-page{
+    display: none;
+  }
+  
+  
+  .story-list{
+    display: none;
+  }
+  .story-list.active  {
+    display: block;
+  }
+  
+  
+  .card{
+    
+        border-radius: 10px 20px 30px 50px; /*top right bottom left*/
+        /* border-radius: 100px;  all sides border radius*/
+        width: 80%;
+        text-align: center;
+        justify-content: center;
+        background-color: rgb(58, 53, 53);
+        color: beige;
+        height: 200px;
+        margin-left: 190px;
+        align-items: center;
+        padding: 10px;
+        gap: 3px;
+        margin-top: 50px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+       }
+       footer{
+        text-align: center;
+        color: azure;
+       }
+       .story{
+        margin-top: 800px;
+       }
+    
+  
+      
+
+    
+              
+</style>
+
+</head>
+<body>
+
+<header>
+  <h1>Priyanka's Story World</h1>
+  <nav>
+    <a onclick="showHome()">Home</a>
+    <a onclick="showStory()">Story</a>
+  </nav>
+</header>
+
+
+   <main>
+     <div class="card">
+        <h3>"Welcome! Dive into a world of captivating tales."<br>
+"Your next great story awaits. Welcome!"<br>
+"Embark on a journey through our collection of stories."<br></h3>
+    </div>
+
+  <!-- Home Page -->
+  <div id="home" class="story-list active">
+   
+    <div class="story">
+      <h3>The Lost Forest</h3>
+      <p>A thrilling adventure in a mysterious forest.</p>
+      <button onclick="showStory()">Read More</button>
+    </div>
+    <div class="story">
+      <h3>Moonlit Romance</h3>
+      <p>A heartwarming love story under the stars.</p>
+      <button onclick="showStory()">Read More</button>
+    </div>
+  </div>
+
+  <!-- Story Page -->
+  <div id="story" class="story-page">
+    <h2>The Lost Forest</h2>
+    <p>Once upon a time, in a dense and mysterious forest, a brave adventurer set out on a journey...</p>
+    <p>Every tree whispered secrets, and magical creatures peeked from the shadows...</p>
+    <p>Would they uncover the lost treasure hidden deep within the forest? Only the courageous could find out!</p>
+    <button onclick="showHome()">Back to Home</button>
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2025 Priyanka's Story World</p>
+</footer>
+
+<script>
+  function showStory() {
+    document.getElementById('home').classList.remove('active');
+    document.getElementById('story').classList.add('active');
+  }
+
+  function showHome() {
+    document.getElementById('story').classList.remove('active');
+    document.getElementById('home').classList.add('active');
+  }
+</script>
+
+</body>
+</html>
