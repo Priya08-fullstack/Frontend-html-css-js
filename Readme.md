@@ -29,3 +29,4 @@ tr>
     img{
         border-radius:100%
     }
+    </style>
